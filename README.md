@@ -5,9 +5,6 @@ LZ Special Chars 是一个运行在 ZTools 内的特殊符号大全插件，提�
 ## 核心能力
 
 - 内置 20+ 分类特殊符号数据（数学、箭头、货币、拼音、日文、韩文、制表符号等）
-- 点击符号一键复制，优先调用 `window.ztools.copyText`，浏览器环境降级到 Clipboard API
-- 右侧分类导航支持点击跳转 + IntersectionObserver 滚动联动高亮
-- 复制成功/失败使用 sonner 提示
 - 自动跟随系统明暗主题
 
 ## 数据与格式
